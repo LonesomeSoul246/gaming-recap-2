@@ -1167,7 +1167,7 @@ body::after{content:"";position:fixed;right:-15vw;bottom:-25vh;width:60vw;height
 .pstage.pbig .pbub{font-size:15px;top:16px}
 .pxp{height:8px;border-radius:99px;background:#ffffff12;overflow:hidden;margin-top:12px}.pxp i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--violet));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
 .pxp.pbig{height:12px}
-.pinfo{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:12px}.pname{display:flex;align-items:center;gap:6px;font-size:24px;font-weight:900;letter-spacing:-.5px}
+.pinfo{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:12px}.pinfo>div:first-child{min-width:0}.pname{display:flex;align-items:center;gap:6px;font-size:24px;font-weight:900;letter-spacing:-.5px}
 .pinfo .help{display:block}.plv{text-align:center;background:#ffffff0c;border-radius:14px;padding:6px 14px}.plv small{display:block;font-size:10px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:1px}.plv b{font-size:28px;font-weight:900}
 .ibtn.tiny{width:28px;height:28px;font-size:13px}
 .pvisit{position:absolute;right:4%;bottom:4px;width:34%;display:flex;flex-direction:column;align-items:center;z-index:2}.pvisit .pwrap{width:100%}.pvisit small{font-size:10px;font-weight:800;background:#0008;padding:2px 8px;border-radius:99px;margin-top:-8px}
@@ -1212,7 +1212,7 @@ body::after{content:"";position:fixed;right:-15vw;bottom:-25vh;width:60vw;height
 .conf{position:fixed;top:-12px;width:8px;height:12px;border-radius:2px;opacity:0;animation:conf 2.6s ease-in forwards}
 @keyframes conf{0%{opacity:1;transform:translateY(0) rotate(0)}100%{opacity:.9;transform:translateY(105vh) rotate(720deg)}}
 .duopet{width:46px;height:46px;object-fit:contain;position:absolute;right:-26px;bottom:18px;filter:drop-shadow(0 3px 4px #0007)}
-@media(max-width:699px){.pname{font-size:20px}.pstage.pbig{height:280px}}
+@media(max-width:699px){.pname{font-size:20px}.pstage.pbig{height:clamp(280px,calc((100vw - 82px) * .91),440px)}}
 @media (prefers-reduced-motion:reduce){.pwrap,.pwrap.egg,.boss.bbig .bicon{animation:none}}
 .pstage.pbig .pwrap{margin-bottom:2.5%!important}
 .pstage .pwrap.egg,.pstage.pbig .pwrap.egg{margin-bottom:-3%!important}
@@ -1226,11 +1226,11 @@ body::after{content:"";position:fixed;right:-15vw;bottom:-25vh;width:60vw;height
 @keyframes bubble{to{background-position:0 -60px,0 -40px,0 -70px}}
 .pacc.img img,.ci span.img img,.bicon.img img{width:100%;height:100%;object-fit:contain}
 .pwrap>.pimg{position:relative;z-index:1}.pwrap>.pacc{z-index:2}.pwrap>.pacc.back{z-index:0;filter:none}
-.pacc.img{width:30cqw;height:30cqw}.aedlg{width:min(1500px,96vw);max-width:96vw;height:92vh;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;padding:0;border:0;border-radius:20px;background:var(--bg,#101216);color:inherit}.aedlg::backdrop{background:#000a}.aehead{position:sticky;top:0;z-index:5;background:var(--panel,#16181d);padding:12px 16px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid #ffffff14}.aeacc{display:flex;flex-wrap:wrap;gap:4px}.aeacc .chip{padding:3px;width:40px;height:40px}.aeacc .chip img{width:100%;height:100%;object-fit:contain}.aebar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;min-height:36px}.aebar label{display:flex;gap:6px;align-items:center;font-size:13px}.aegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;padding:12px 16px}.aecell{background:var(--panel2,#1b1e25);border-radius:14px;padding:6px;border:2px solid transparent}.aecell.sel{border-color:var(--accent,#7c9cff)}.aecell.set small::after{content:' ✓';color:#4ade80}.aecell small{display:block;font-size:11px;color:var(--muted);margin-bottom:2px}.aebox{aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;touch-action:none;cursor:grab}.aebox .pwrap{width:100%;animation:none!important}.accprev{display:flex;align-items:center;gap:14px;margin:4px 0 10px}.accprev>div{width:110px;height:110px;display:flex;align-items:flex-end;justify-content:center;background:var(--panel2);border-radius:16px;overflow:hidden}.accprev .pwrap{width:100px;margin:0;animation:none}.accprev small{color:var(--muted);font-size:13px}@media(hover:none){.accprev{display:none}}.pacc.k-side{z-index:3}.pacc.k-neck{z-index:2}
+.pacc.img{width:30cqw;height:30cqw}.aedlg{width:min(1500px,96vw);max-width:96vw;height:92vh;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;padding:0;border:0;border-radius:20px;background:var(--bg,#101216);color:inherit}.aedlg::backdrop{background:#000a}.aehead{position:sticky;top:0;z-index:5;background:var(--panel,#16181d);padding:12px 16px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid #ffffff14}.aeacc{display:flex;flex-wrap:wrap;gap:4px}.aeacc .chip{padding:3px;width:40px;height:40px}.aeacc .chip img{width:100%;height:100%;object-fit:contain}.aebar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;min-height:36px}.aebar label{display:flex;gap:6px;align-items:center;font-size:13px}.aegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;padding:12px 16px}.aecell{background:var(--panel2,#1b1e25);border-radius:14px;padding:6px;border:2px solid transparent}.aecell.sel{border-color:var(--accent,#7c9cff)}.aecell.set small::after{content:' ✓';color:#4ade80}.aecell small{display:block;font-size:11px;color:var(--muted);margin-bottom:2px}.aebox{aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;touch-action:none;cursor:grab}.aebox .pwrap{width:100%;animation:none!important}.accprev{display:flex;align-items:center;gap:14px;margin:4px 0 10px}.accprev>div{flex:none;width:110px;height:110px;display:flex;align-items:flex-end;justify-content:center;background:var(--panel2);border-radius:16px;overflow:hidden}.accprev .pwrap{width:calc(100px / max(1, var(--s)));margin:0;animation:none}.accprev small{color:var(--muted);font-size:13px}@media(hover:none){.accprev{display:none}}.pacc.k-side{z-index:3}.pacc.k-neck{z-index:2}
 .ci span.img{width:30px;height:30px}
 .bicon.img{padding:2px}.bicon img{display:block}
 .pimg.sil{filter:brightness(0) invert(.75) opacity(.18)}
-.pnext{display:flex;flex-direction:column;align-items:center;margin-left:auto;margin-right:10px}.pnfig{width:58px;height:58px;display:flex;align-items:flex-end;justify-content:center}.pnfig .pwrap{width:58px;margin:0;animation:none}
+.pnext{flex:none;display:flex;flex-direction:column;align-items:center;margin-left:auto;margin-right:10px}.pnfig{width:58px;height:58px;display:flex;align-items:flex-end;justify-content:center}.pnfig .pwrap{width:58px;margin:0;animation:none}
 .pnext small{font-size:9px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;white-space:nowrap}
 .gainf{position:absolute;top:30%;left:50%;transform:translateX(-50%);font-size:28px;font-weight:900;color:var(--cyan);text-shadow:0 3px 14px #000a;z-index:5;pointer-events:none;animation:gainf 2.4s .6s ease-out both}
 @keyframes gainf{0%{opacity:0;transform:translate(-50%,20px) scale(.7)}15%{opacity:1;transform:translate(-50%,0) scale(1.1)}70%{opacity:1}100%{opacity:0;transform:translate(-50%,-60px) scale(1)}}
@@ -1416,6 +1416,8 @@ html.light body.light .chip.on,html.light body.light .seg button.on{background:v
 html.light body.light .adoor{background:linear-gradient(160deg,#F6E2C4,#EBCFA6);color:#8A5A2E;border-color:#d9a46a66;box-shadow:inset 0 2px 0 #ffffff80}
 html.light body.light .adoor.open{background:linear-gradient(160deg,#E3F2E0,#CFE8CA);color:#3F7F50}
 html.light body.light .ybar{background:#5a3d241a}
+html.light body.light .wraphero .num,html.light body.light .wraphero .sub{color:var(--ink)}   /* Wrapped-Start: helle Schrift auf hellem Verlauf (6.12., Test ui_hell) */
+html.light body.light .season em{background:#0A1C2A;color:#fff}   /* Start-Knopf auf dem farbigen Banner bleibt dunkel (6.12.: war weiß auf Creme, Test ui_hell) */
 html.light body.light .home .hvisit small{background:#fffc;color:#3B2F26}
 </style>
 </head>
@@ -2281,19 +2283,32 @@ async function ntfyPartner(title, message, tags=["video_game"]){
 /* ---------- Was ist neu ---------- */
 // „Was ist neu“: alles vom 22.11.2026 (Update am Morgen + großer Umbau). Antippen springt an die Stelle.
 // „Was ist neu“: alles vom 22.11.2026. Antippen springt an die Stelle.
-const CHANGELOG = [{v:"2026-12-06b", top:[
+const CHANGELOG = [{v:"2026-12-06c", top:[
+    ["Alle Hüte, Haarreifen, Brillen und Halsschmuck neu gezeichnet – sie sitzen jetzt richtig auf den Begleitern, der Schal liegt sogar hinten um den Hals", "#/begleiter"],
+    ["Autumo, Frostius, Blossom, Solero, Vexa und Aeru neu gezeichnet – endlich gestochen scharf", "#/begleiter"],
+    ["Eure Band-Punkte sind jetzt bei euch beiden gleich: Grüße, Raid-Siege und Überraschungen von euch beiden zählen mit", "#/freunde"],
     ["Eure Antworten aus dem Adventskalender bleiben in eurer Geschichte – auch nach Weihnachten", "story"],
-    ["Im Januar könnt ihr alle Kapitel und Antworten im Advent-Reiter noch in Ruhe nachlesen", "adv"],
-    ["Silvester: Das Feuerwerk kommt auch, wenn du die App erst kurz nach Mitternacht öffnest", "#/uebersicht"]], groups:[]},
-  {v:"2026-12-06", top:[
-    ["Neue Accessoires: Hüte, Haarreifen, Schal und Kette sitzen jetzt richtig auf den Begleitern – der Schal liegt sogar hinten um den Hals", "#/begleiter"],
-    ["Koppla hat zwei Köpfe – jetzt trägt auch jeder Kopf sein eigenes Accessoire", "#/begleiter"],
-    ["Kopfhörer und Ohrenschützer sitzen jetzt an den Ohren statt im Gesicht, neue Wichtelmütze", "#/begleiter"],
-    ["Hüte und Schmuck bei allen 20 Begleitern auf allen Stufen einzeln eingestellt", "#/begleiter"],
-    ["Alle Hüte, Haarreifen, Brillen und Halsschmuck neu gezeichnet – sitzen jetzt richtig herum und in passender Größe", "#/begleiter"],
-    ["Koppla: der linke Kopf trägt sein Accessoire jetzt gespiegelt, passend zur Blickrichtung", "#/begleiter"],
-    ["Große Begleiter am PC werden oben nicht mehr abgeschnitten", "#/begleiter"],
-    ["Autumo, Frostius, Blossom, Solero, Vexa und Aeru neu gezeichnet – endlich gestochen scharf", "#/begleiter"]], groups:[]},
+    ["Neu in den Einstellungen: Du kannst prüfen, ob deine Online-Sicherung in Ordnung ist", "set:sys"]],
+  groups:[
+    ["Begleiter", [["Koppla hat zwei Köpfe – jetzt trägt jeder Kopf sein eigenes Accessoire, passend zur Blickrichtung", "#/begleiter"],
+      ["Kopfhörer und Ohrenschützer sitzen jetzt an den Ohren statt im Gesicht, dazu eine neue Wichtelmütze", "#/begleiter"],
+      ["Hüte und Schmuck bei allen 20 Begleitern auf allen Stufen einzeln eingestellt", "#/begleiter"],
+      ["Das Sammelalbum zeigt die Begleiter jetzt ohne Accessoires und Fest-Kleidung", "#/begleiter"],
+      ["Nichts wird mehr abgeschnitten: große Begleiter am PC, in der Sammlung und auf der großen Bühne am Handy", "#/begleiter"],
+      ["Kleine Bildfehler bei 14 Begleitern entfernt, zum Beispiel die halbe Sonne bei Neruma", "#/begleiter"],
+      ["Neue Bilder erscheinen sofort – kein altes Bild bleibt mehr hängen", "#/begleiter"]]],
+    ["Advent", [["Im Januar könnt ihr alle Kapitel und Antworten im Advent-Reiter noch in Ruhe nachlesen", "adv"],
+      ["Beim gemeinsamen Türchen steht jetzt, wie aktuell der Stand des anderen ist", "adv"],
+      ["Silvester: Das Feuerwerk kommt auch, wenn du die App erst kurz nach Mitternacht öffnest", "#/uebersicht"],
+      ["Silvester-Geschenke kommen am Handy auch an, wenn der PC aus ist", "adv"],
+      ["Eine kleine Überraschung für später ist vorbereitet 🤫", "adv"]]],
+    ["Handy", [["„Änderungen unterwegs“ verschwindet jetzt, sobald der PC alles übernommen hat", "#/uebersicht"],
+      ["Das Handy teilt seinen Stand jetzt auch beim Öffnen der App mit dem anderen", "#/freunde"]]],
+    ["Einstellungen", [["Zurücksetzen löscht nichts mehr: Der aktuelle Stand wird vorher beiseitegelegt und lässt sich zurückholen", "set:sys"],
+      ["Bevor die App selbst etwas an deinen Daten repariert, legt sie immer eine Sicherung an", "set:sys"],
+      ["Der Systemcheck sagt Bescheid, wenn die Online-Sicherung älter als 2 Tage ist", "set:sys"],
+      ["Heller Modus: viele Texte sind jetzt deutlich besser lesbar", "set:allg"],
+      ["Wenn ein Teil der App mal einen Fehler hat, bleibt der Rest trotzdem sichtbar", "set:sys"]]]]},
   {v:"2026-12-05", top:[
     ["Die Handy-App klappt jetzt auch, wenn der PC aus ist: Türchen, Abstimmen, Antworten und Anziehen gehen sofort", "adv"],
     ["Was du im Adventskalender bekommst, kannst du direkt am Handy anziehen", "#/begleiter"],
@@ -2845,10 +2860,12 @@ function bandPoints(){
   const pa = S.data.partner; if (!pa) return null;
   if (S._band && S._band[0] === S.data) return S._band[1];
   const ev = duoEvenings(pa), A = S.data.advent || {}, my = new Set(Object.keys(A.o||{})), th = new Set(pa.advent||[]);
-  const greets = (S.data.greets||[]).length + ((pa.greets_sent||0));
+  const greets = (S.data.greets||[]).length + (pa.greets_n||0);   // empfangene Grüße beider Seiten (gleich bei beiden)
   const daysMe = new Set((S.data.sessions||[]).map(x=>isoDay(new Date((x[1]-5*3600)*1000)))), daysPa = new Set((pa.sess||[]).map(x=>isoDay(new Date((x[1]-5*3600)*1000))));
   const sameDays = [...daysMe].filter(d=>daysPa.has(d)).length;
   const P = S.data.pet || {}, ch = chronicle();
+  // Band-Punkte sind bei beiden gleich: Raid-Siege und Grüße zählen von beiden Seiten, Überraschungen nach demselben Termin
+  const nowS = new Date().toISOString().slice(0,16), myRaids = P.raid_wins != null ? +P.raid_wins || 0 : (P.history||[]).filter(h=>h.won && h.kind==="raid").length;
   const parts = {
     "Gemeinsame Abende": ev ? ev.n : 0,
     "Grüße": Math.floor(greets / 5),
@@ -2856,8 +2873,8 @@ function bandPoints(){
     "Gemeinsame Türchen & Antworten": [...my].filter(k=>th.has(k)).length / 4 + Object.keys(pa.advent_a||{}).length,
     "Erfüllte Wünsche": ch.filter(e=>e.id.startsWith("wi:")).length * 2,
     "Doppelseiten & beide durchgespielt": ch.filter(e=>e.kind==="moment" && e.them).length + ch.filter(e=>e.id.startsWith("bd:")).length * 2,
-    "Überraschungen": ((pa.surprises||[]).filter(x=>x.open).length + (S.data.surprises||[]).filter(x=>x.reveal <= new Date().toISOString().slice(0,16)).length),
-    "Raid-Siege": (P.history||[]).filter(h=>h.won && h.kind==="raid").length * 2,
+    "Überraschungen": ((pa.surprises||[]).filter(x=>x.open || x.reveal <= nowS).length + (S.data.surprises||[]).filter(x=>x.reveal <= nowS).length),
+    "Raid-Siege": (myRaids + ((pa.pet||{}).raid_wins||0)) * 2,
     "Ausflüge & Mitbringsel": tripsDone().length + [...(S.data.visits||[]), ...((pa.visits)||[])].filter(v=>v.kind === "gift").length / 2};
   const pts = Math.floor(Object.values(parts).reduce((s,x)=>s+x,0));
   const out = {pts, parts}; S._band = [S.data, out]; return out;
@@ -3159,9 +3176,12 @@ window.findEgg = id => { const day = isoDay(nowD()), f = store.get("gr_eggs_" + 
 function buildLightCss(){
   if ($("#lightcss")) return;
   const DARK = {"16, 18, 22":"245, 238, 227", "24, 27, 33":"255, 251, 245", "31, 35, 42":"243, 233, 220", "20, 22, 27":"250, 244, 236", "26, 29, 36":"255, 251, 245", "26, 32, 64":"232, 222, 206"};
-  const conv = t => t.replace(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\)/g, (m, r, g, b, a) => {
+  // Textfarbe (color) bleibt dunkel, wenn sie dunkel ist: dunkle Schrift steht auf hellen Flächen und ist im hellen Modus richtig
+  // (6.12.: „Feierabend-Gamer“ auf der gelben Karte wurde sonst Creme auf Creme, Test ui_hell)
+  const conv = (t, txt) => t.replace(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\)/g, (m, r, g, b, a) => {
       const k = `${r}, ${g}, ${b}`;
       if (k === "255, 255, 255" && a !== undefined) return `rgba(90, 61, 36, ${Math.min(.5, Number(a) * 1.15).toFixed(3)})`;
+      if (txt) return m;
       if (DARK[k]) return a !== undefined ? `rgba(${DARK[k]}, ${a})` : `rgb(${DARK[k]})`;
       const mx = Math.max(+r, +g, +b); if (mx < 72 && mx > 8){ const t = 250 - (mx - 8) / 64 * 10; return a !== undefined ? `rgba(${Math.round(t)}, ${Math.round(t - 6)}, ${Math.round(t - 16)}, ${a})` : `rgb(${Math.round(t)}, ${Math.round(t - 6)}, ${Math.round(t - 16)})`; }
       return m; });
@@ -3170,7 +3190,7 @@ function buildLightCss(){
     if (r.cssRules && r.media){ walk(r.cssRules, `@media ${r.media.mediaText}`); continue; }
     if (!r.selectorText || !r.style || /body\.light/.test(r.selectorText)) continue;
     const decl = []; for (const prop of r.style){
-      const v = r.style.getPropertyValue(prop); let nv = conv(v); if (/\binitial\b/.test(nv)){ if (prop !== "background-image") continue; nv = nv.replace(/\binitial\b/g, "none"); } if (nv !== v) decl.push(`${prop}:${nv}${r.style.getPropertyPriority(prop) ? " !important" : ""}`); }
+      const v = r.style.getPropertyValue(prop); let nv = conv(v, prop === "color"); if (/\binitial\b/.test(nv)){ if (prop !== "background-image") continue; nv = nv.replace(/\binitial\b/g, "none"); } if (nv !== v) decl.push(`${prop}:${nv}${r.style.getPropertyPriority(prop) ? " !important" : ""}`); }
     if (!decl.length) continue;
     const sel = r.selectorText.split(",").map(x=>/^\s*(html|body|:root)\b/.test(x) ? x.replace(/^\s*(html|body|:root)/, "body.light") : `body.light ${x.trim()}`).join(",");
     out.push(wrap ? `${wrap}{${sel}{${decl.join(";")}}}` : `${sel}{${decl.join(";")}}`); } };
@@ -4951,7 +4971,7 @@ function renderPet(){
     <button class="btn ghost small" onclick="petPostcard()">Postkarte erstellen</button></section>`;
   h += `<section data-part="samm" class="card s12 x6 reveal"><h3>📖 Sammelalbum <span class="h3s">${al.size} / ${Object.keys(PET_INFO).length*3} entdeckt</span></h3><div class="album">${Object.entries(PET_INFO).map(([sp,inf])=>
       `<div class="alrow"><small>${esc(inf.name)}${inf.season?`<br><i style="opacity:.7;font-style:normal">${esc(inf.season)}</i>`:""}</small>${[1,2,3].map(st=>{ const f = al.has(`${sp}_${st}`);
-        return `<div class="alc ${f?"":"unk"}" title="${f?esc(inf.stages[st-1]):"Noch nicht entdeckt"}">${petFig({sp, stage:st, lvl:1}, {sil:!f, scale:.95})}<span>${f?esc(inf.stages[st-1]):"???"}</span></div>`; }).join("")}</div>`).join("")}</div></section>`;
+        return `<div class="alc ${f?"":"unk"}" title="${f?esc(inf.stages[st-1]):"Noch nicht entdeckt"}">${petFig({sp, stage:st, lvl:1}, {sil:!f, scale:.95, nofest:1})}<span>${f?esc(inf.stages[st-1]):"???"}</span></div>`; }).join("")}</div>`).join("")}</div></section>`;
   // Erinnerungen
   const mem = P.memories || [];
   if (mem.length) h += `<section data-part="pet" class="card s12 x6 reveal"><h3>📔 Erinnerungen</h3><div class="mems ${S.memAll?"all":""}">${mem.slice(0, S.memAll ? 60 : 7).map(m=>`<div class="mem"><span>${m.i}</span><div><b>${esc(m.t)}</b><small>${fdate(new Date(m.d+"T12:00"))}</small></div></div>`).join("")}</div>
@@ -5471,7 +5491,7 @@ function renderWrapped(){
   const deep = decodeURIComponent(location.hash.split("/")[2] || "");   // aus der Push-Nachricht: direkt ein Monat
   if (deep){ history.replaceState(null, "", "#/wrapped"); if (wrapModes().some(m=>m[0]===deep)){ W.mode = deep; setTimeout(()=>startWrapped(), 400); } }
   if (!wrapModes().some(m=>m[0]===W.mode)) W.mode = "year";
-  setView(statSeg() + `<section class="card hero reveal in" style="min-height:58vh;justify-content:center;text-align:center;align-items:center">
+  setView(statSeg() + `<section class="card hero wraphero reveal in" style="min-height:58vh;justify-content:center;text-align:center;align-items:center">
     <div class="eyebrow">Dein Gaming Recap</div><div class="num" style="font-size:clamp(70px,20vw,170px);line-height:1;padding-bottom:.12em">Wrapped</div>
     <div class="sub" style="margin:10px auto 18px">Deine Story: Stunden, Top-Spiele, dein Gamer-Typ und Rekorde. Am Ende gibt's dein Poster als Bild zum Teilen.</div>
     <div class="chips" id="wrapChips" style="justify-content:center;flex-wrap:wrap">${wrapModes().filter(m=>!m[2]).map(([k,l])=>`<button class="chip ${W.mode===k?"on":""}" data-k="${esc(k)}" onclick="setWrapMode('${k}')">${esc(l)}</button>`).join("")}${(()=>{ const old = wrapModes().filter(m=>m[2]); return old.length ? `<select class="chip" style="width:auto" onchange="if(this.value){setWrapMode(this.value)}"><option value="">Ältere Jahre ▾</option>${old.map(([k,l])=>`<option value="${esc(k)}" ${W.mode===k?"selected":""}>${esc(l)}</option>`).join("")}</select>` : ""; })()}</div>
@@ -6446,9 +6466,10 @@ window.openSettings = async () => {
       <p class="help">Laufende Spiel-Sessions gehen beim Neustart nicht verloren. Nach „Beenden“ startest du es wieder über <b>Start</b> im Ordner GamingRecap (oder es startet beim nächsten Windows-Start von selbst).</p>
     </fieldset>
     <fieldset data-tab="sys"><legend>💾 Sicherung auf diesem PC</legend>
-      <p class="help" style="margin-top:0">Kopie von Spielverlauf, Begleiter und Programm im Ordner <code>daten\sicherung</code>. Wird vor jedem Update automatisch angelegt. Zurückholen: <b>Zuruecksetzen.bat</b> im Ordner GamingRecap.</p>
+      <p class="help" style="margin-top:0">Kopie von Spielverlauf, Begleiter und Programm im Ordner <code>daten\sicherung</code>. Wird vor jedem Update und vor jeder Datenreparatur automatisch angelegt. Zurückholen: <b>Zuruecksetzen.bat</b> im Ordner GamingRecap. Dabei wird nichts gelöscht: Der Stand davor kommt in eine eigene Sicherung 🔒.</p>
       <div id="bkBox"><p class="help">Lade …</p></div>
-      <button class="btn ghost small" type="button" onclick="makeBackup()">💾 Jetzt sichern</button></fieldset>
+      <div class="inl" style="flex-wrap:wrap;gap:8px"><button class="btn ghost small" type="button" onclick="makeBackup()">💾 Jetzt sichern</button>
+        <button class="btn ghost small" type="button" onclick="checkCloudBackup()">☁️ Online-Sicherung prüfen</button></div><div id="bkCheck"></div></fieldset>
     <fieldset data-tab="sys"><legend>🔍 Fehler-Wächter</legend><div id="wBox"><p class="help">Lade …</p></div></fieldset>
     <fieldset data-tab="sys"><legend>🔄 Updates</legend><div id="updBox"><p class="help">Lade …</p></div></fieldset>
     <fieldset data-tab="duo"><legend>💞 Wir zwei</legend>
@@ -6605,9 +6626,18 @@ window.setFeat = async (k, on) => { await saveKv("features", {...(S.data.feature
 async function loadBackups(){
   const b = $("#bkBox"); if (!b) return;
   try { const r = await (await fetch("/api/backup/local", {cache:"no-store"})).json();
-    b.innerHTML = r.list && r.list.length ? `<div class="hlist">${r.list.slice(0,5).map(x=>`<div class="hitem"><span>💾</span><div><b>${esc(x.name)}</b> <span class="help" style="margin:0">${num(x.mb,1)} MB</span></div></div>`).join("")}</div>` : `<p class="help">Noch keine Sicherung.</p>`;
+    const rep = (r.reparaturen||[]).slice(0,3);
+    b.innerHTML = (r.list && r.list.length ? `<div class="hlist">${r.list.slice(0,6).map(x=>`<div class="hitem"><span>${x.geschuetzt?"🔒":"💾"}</span><div><b>${esc(x.name)}</b> <span class="help" style="margin:0">${num(x.mb,1)} MB${x.geschuetzt?" · wird nie automatisch gelöscht":""}</span></div></div>`).join("")}</div>` : `<p class="help">Noch keine Sicherung.</p>`)
+      + (rep.length ? `<p class="help" style="margin:10px 0 4px"><b>Datenreparaturen</b></p><div class="hlist" id="repList">${rep.map(e=>`<div class="hitem"><span>${e.nachpruefung==="ok"?"🛠️":"⚠️"}</span><div><b>${esc(e.was||e.name)}</b> <span class="help" style="margin:0">${esc((e.at||"").slice(0,10))} · Nachprüfung: ${esc(e.nachpruefung||"–")} · zurück: Sicherung ${esc(e.sicherung||"")}</span></div></div>`).join("")}</div>` : "");
   } catch(e){ b.innerHTML = `<p class="help">–</p>`; }
 }
+window.checkCloudBackup = async () => {
+  const b = $("#bkCheck"); if (!b) return; b.innerHTML = `<p class="help">Prüfe …</p>`;
+  try { const r = await (await fetch("/api/backup/check", {cache:"no-store"})).json();
+    b.innerHTML = r.error || r.fehler ? `<p class="help">⚠️ ${esc(r.error || r.fehler)}</p>`
+      : `<p class="help">${r.ok?"✅":"⚠️"} Online-Sicherung vom ${esc(new Date(r.at).toLocaleString("de-DE"))} (vor ${num(r.alter_std,0)} Std.) ist lesbar${r.ok?" und vollständig.":": "+esc((r.probleme||[]).join(", "))}</p>`;
+  } catch(e){ b.innerHTML = `<p class="help">⚠️ Prüfung ging nicht.</p>`; }
+};
 window.makeBackup = async () => { try { const r = await post("/api/backup/local", {}); toast(`Gesichert: ${r.name}`); loadBackups(); } catch(e){ alert(e.message); } };
 // Übersicht aus Kacheln: Status auf einen Blick, Seltenes unter „Erweitert“
 const SET_TABS = [["allg","🎨","Allgemein & Design"],["quellen","🎮","Spiele-Quellen & Keys"],["handy","📱","Handy & Push"],["duo","💞","Wir zwei"],["sys","🖥️","System & Updates"]];
